@@ -1,0 +1,50 @@
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+env/
+.venv/
+ENV/
+
+# =========================
+# IDE settings
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Logs and runtime files
+# =========================
+*.log
+*.tmp
+
+# =========================
+# Python distribution
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Project-specific files (your case)
+# =========================
+languages.txt
+*.txt_*   
+
+# config backup
+
+config_backup.txt
